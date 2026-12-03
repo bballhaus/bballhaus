@@ -6,6 +6,7 @@ AI engineer building systems that separate what should be automated from what is
 
 | Project | What it asks | Stack |
 |---|---|---|
+| [**context-stress-test**](https://github.com/riyanarain/context-stress-test) | How much do long-horizon AI agents fail because they lose context? On healthcare tasks, a lossless tool-output proxy let Codex solve 48 of 48 marathon tasks (production Codex: 42). In progress, with Riya Narain. · CS 224V | Python · MCP · Synthea |
 | [**emergent-cooperation-pandemic**](https://github.com/bballhaus/emergent-cooperation-pandemic) | Can selfish multi-agent RL agents learn to share scarce medical resources during a pandemic? An *impact reward* cuts deaths 4–11% vs. selfish baselines. · CS 224R | PyTorch · IPPO / MAPPO · SEIR sim |
 | [**cot-faithfulness-audit**](https://github.com/bballhaus/cot-faithfulness-audit) | Is chain-of-thought causal, or post-hoc rationalization? Logit lens + activation patching on Llama-3-8B. · CS 281 | TransformerLens · Llama-3 |
 | [**showjumping-ssl**](https://github.com/bballhaus/showjumping-ssl) | Predicting showjumping outcomes from broadcast video with self-supervised video representations, controlling for the venue confound. · CS 131 | R(2+1)D · YOLOv8 · InfoNCE |
