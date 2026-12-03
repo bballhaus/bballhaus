@@ -9,6 +9,7 @@ Each public repository below has an AGENTS.md with setup, run, and test instruct
 
 ## Research projects
 
+- [context-stress-test](https://github.com/riyanarain/context-stress-test): Studies how much long-horizon AI agents fail because of lost context, using Codex on healthcare work. Analyzes public CHI-Bench traces, runs controlled tasks on an agentic mock EHR (Synthea patients, served over MCP), and tests a lossless tool-output proxy that stores long results for the agent to search and reread; the proxy solved 48 of 48 marathon tasks against 42 for production Codex. Stanford CS 224V, Fall 2026, in progress. With Riya Narain. Python, MCP.
 - [emergent-cooperation-pandemic](https://github.com/bballhaus/emergent-cooperation-pandemic): Multi-agent RL (IPPO, MAPPO, DQN, peer incentives) on a multi-city SEIR pandemic simulator; an impact reward teaches selfish agents to share ventilators, cutting deaths 4-11% vs. selfish baselines. Stanford CS 224R, Spring 2026. With Riya Narain. Python, PyTorch.
 - [cot-faithfulness-audit](https://github.com/bballhaus/cot-faithfulness-audit): Tests whether chain-of-thought in Llama-3-8B-Instruct is causal or post-hoc rationalization, using logit lens, tuned lens, and activation patching. Stanford CS 281. With Riya Narain. Python, TransformerLens.
 - [showjumping-ssl](https://github.com/bballhaus/showjumping-ssl): Predicts showjumping jump outcomes from broadcast video with a self-supervised R(2+1)D encoder, a domain-adversarial venue head, and leave-one-venue-out evaluation to control for the venue confound. Stanford CS 131, Spring 2026. Python, PyTorch, YOLOv8.
@@ -29,7 +30,7 @@ Each public repository below has an AGENTS.md with setup, run, and test instruct
 
 ## Open source
 
-- [crewAI](https://github.com/crewAIInc/crewAI): Three merged pull requests to the multi-agent orchestration framework: an offline evaluation runner for agent routing and guardrail decisions (https://github.com/crewAIInc/crewAI/pull/8230, 46 tests, mutation-tested), credential-free AWS Bedrock contract tests (https://github.com/crewAIInc/crewAI/pull/9096), and a fix so each Flow gets its own state id from a class-level initial_state (https://github.com/crewAIInc/crewAI/pull/9499). Also filed bugs https://github.com/crewAIInc/crewAI/issues/9095 (Bedrock Converse content parts) and https://github.com/crewAIInc/crewAI/issues/9498 (shared Flow state id).
+- [crewAI](https://github.com/crewAIInc/crewAI): Four merged pull requests to the multi-agent orchestration framework: an offline evaluation runner for agent routing and guardrail decisions (https://github.com/crewAIInc/crewAI/pull/8230, 46 tests, mutation-tested), credential-free AWS Bedrock contract tests (https://github.com/crewAIInc/crewAI/pull/9096), a fix so each Flow gets its own state id from a class-level initial_state (https://github.com/crewAIInc/crewAI/pull/9499), and a fix so file path checks reject only real .. segments instead of any name containing two dots (https://github.com/crewAIInc/crewAI/pull/10091). Also filed bugs https://github.com/crewAIInc/crewAI/issues/9095 (Bedrock Converse content parts) and https://github.com/crewAIInc/crewAI/issues/9498 (shared Flow state id).
 
 ## Skills
 
